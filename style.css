@@ -15,7 +15,7 @@ body {
   width: 400px;
   height: 400px;
   background-color: blueviolet;
-  margin: 40px auto;
+  margin: 60px auto;
   cursor: crosshair;
   z-index: 10;
 
@@ -81,8 +81,14 @@ body {
     }
   }
 
-  span {
+  .button-info {
     font-size: 14px;
-    display: inline;
+    margin-left: 8px;
+    color: rgb(80, 80, 80);
+  }
+
+  .button-wrapper {
+    display: flex;
+    align-items: center;
   }
 }
