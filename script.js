@@ -39,11 +39,10 @@ let divCount = columnCount * rowCount;
 
 divMaker(divCount);
 
-myform.addEventListener("submit", (e) => {
+boxSizeInput.addEventListener("input", (e) => {
   e.preventDefault();
 
-  divSize = e.target[0].value;
-  delay = e.target[1].value;
+  divSize = e.target.value;
 
   root.style.setProperty("--div-size", `${divSize}px`);
 
@@ -53,6 +52,10 @@ myform.addEventListener("submit", (e) => {
   divCount = columnCount * rowCount;
   // console.log(divCount);
 
+  divMaker(divCount);
+});
+delayInput.addEventListener("input", (e) => {
+  delay = e.target.value;
   divMaker(divCount);
 });
 

@@ -62,33 +62,4 @@ body {
     margin: 4px 0px 16px 0px;
     padding: 4px;
   }
-
-  .submit {
-    padding: 4px 12px;
-    width: fit-content;
-    border: 1px solid black;
-    color: black;
-    cursor: pointer;
-    font-size: 16px;
-
-    &:hover {
-      background-color: black;
-      color: white;
-    }
-
-    &:active {
-      scale: 0.96;
-    }
-  }
-
-  .button-info {
-    font-size: 14px;
-    margin-left: 8px;
-    color: rgb(80, 80, 80);
-  }
-
-  .button-wrapper {
-    display: flex;
-    align-items: center;
-  }
 }
