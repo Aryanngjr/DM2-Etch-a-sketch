@@ -1,0 +1,48 @@
+<!doctype html>
+<html land="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Title of the site -->
+    <title>Document</title>
+
+    <!-- Styles -->
+    <link href="style.css" rel="stylesheet" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <div class="form-wrapper">
+      <form id="myform">
+        <lable class="label" for="range-input"
+          >Inner Box size: <span class="box-size">20px</span></lable
+        >
+        <input
+          type="range"
+          name="range-input"
+          class="box-size-range"
+          min="8"
+          max="128"
+          step="8"
+          value="20"
+        />
+
+        <lable class="label" for="range-input"
+          >Disappear delay: <span class="delay-text">1s</span></lable
+        >
+        <input
+          type="range"
+          name="range-input"
+          class="delay-range"
+          min="0.1"
+          max="5"
+          step="0.3"
+          value="1"
+        />
+        <button type="submit" class="submit">Apply</button
+        ><span>Apply changes!</span>
+      </form>
+    </div>
+    <div class="container"></div>
+  </body>
+</html>

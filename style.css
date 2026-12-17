@@ -1,0 +1,88 @@
+:root {
+  --div-size: 20px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+body {
+  background-color: rgb(200, 200, 200);
+}
+.container {
+  width: 400px;
+  height: 400px;
+  background-color: blueviolet;
+  margin: 40px auto;
+  cursor: crosshair;
+  z-index: 10;
+
+  display: flex;
+  flex-wrap: wrap;
+  /* Horizontal distribution */
+  justify-content: flex-start;
+
+  /* Vertical distribution */
+  align-content: stretch;
+
+  /* Stretch items vertically within each row */
+  align-items: stretch;
+
+  gap: 0;
+
+  .inner-block {
+    flex-shrink: 0;
+    flex-grow: 1;
+    height: auto;
+    width: var(--div-size);
+    /* border: 2px solid white; */
+    /* background: rgba(240,240,240,0.5); */
+
+    /* opacity: 0; */
+
+    transition: opacity 0.5s ease-in;
+  }
+}
+
+#myform {
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  flex-direction: column;
+  margin-left: 20px;
+  margin-top: 20px;
+
+  .label {
+    font-size: 14px;
+  }
+
+  input {
+    margin: 4px 0px 16px 0px;
+    padding: 4px;
+  }
+
+  .submit {
+    padding: 4px 12px;
+    width: fit-content;
+    border: 1px solid black;
+    color: black;
+    cursor: pointer;
+    font-size: 16px;
+
+    &:hover {
+      background-color: black;
+      color: white;
+    }
+
+    &:active {
+      scale: 0.96;
+    }
+  }
+
+  span {
+    font-size: 14px;
+    display: inline;
+  }
+}
